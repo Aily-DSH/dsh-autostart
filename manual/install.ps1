@@ -46,7 +46,7 @@ If Err.Number <> 0 Then
 End If
 '@
 $body = $template.Replace('__EXE__', $Exe).Replace('__LOG__', $log).Replace('__DELAY_MS__', [string]($DelaySeconds * 1000))
-Set-Content -LiteralPath $vbs -Value $body -Encoding ASCII
+Set-Content -LiteralPath $vbs -Value $body -Encoding Unicode
 $value = 'wscript.exe "' + $vbs + '"'
 
 Set-ItemProperty -Path $key -Name $name -Value $value

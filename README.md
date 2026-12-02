@@ -35,11 +35,12 @@ dsh plugin add link:C:\path\to\dsh-autostart
 
 ## 旧的手动脚本
 
-`manual/` 里保留了最初的 `install.ps1` / `status.ps1` / `uninstall.ps1` / `launch.vbs`，
+`manual/` 里保留了最初的 `install.ps1` / `status.ps1` / `uninstall.ps1`，
 供没有装插件时手动使用。插件安装后请用设置里的开关，二者写的是同一个 Run 值。
 
 ## 限制
 
 - 只支持 Windows；
 - 只对当前用户生效（不是所有用户）；
+- 可通过环境变量 `DSH_AUTOSTART_EXE` 显式指定 `DeepSeek Harness.exe` 路径；
 - 如果客户端被移动到别的路径，重新开关一次即可更新启动器里的目标路径。
